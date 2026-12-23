@@ -1,0 +1,40 @@
+HIDDEN HANGER — WEBSITE UPDATE
+==============================
+
+THIS IS AN UPDATE FOR YOUR EXISTING WEBSITE
+- Keep using your current Supabase project and existing owner login.
+- Keep your current Netlify site. Do not create a new site.
+- Keep the config.js file in this folder. It already contains the browser-safe project URL and publishable key.
+- This is a catalogue-only website: no cart, checkout, Add to Bag or online ordering.
+
+WHAT'S INCLUDED
+- Product catalogue with quick-view and full product detail pages.
+- No product prices are shown on the public website or in the owner dashboard.
+- Product Studio lets you upload multiple photos, add descriptions and details, and publish, draft, mark sold out, edit or delete products.
+- Customer Love section: upload customer photos and reviews from Instagram/WhatsApp, then publish or keep them as drafts.
+- Website Appearance manager: replace the homepage hero photo, all three moodboard photos, Our Story photo and logo from the dashboard.
+- Gentle floating movement on catalogue product cards, with reduced-motion accessibility support.
+- Customers enquire through the website's WhatsApp/social links; the site does not take orders or payments.
+
+DEPLOY THE UPDATE
+1. Unzip this package on your computer.
+2. Open the folder named hidden_hanger_build.
+3. Go to your EXISTING Netlify site dashboard and open Deploys.
+4. Drag the contents of hidden_hanger_build into the manual deploy area. Make sure index.html, admin.html, config.js and the logo file are at the top level of the upload (not buried inside another folder).
+5. Wait for Netlify to finish deploying.
+6. Open your existing website and refresh it. If the old version remains, press Ctrl + Shift + R.
+7. Open YOUR-EXISTING-SITE-URL/admin.html and sign in with your existing owner email and password.
+
+IMPORTANT DATABASE NOTE
+Your existing Supabase setup already contains the products, customer_reviews and site_media tables used by this package. You do not need to create a new Supabase project, create another owner account, or replace your database. Do not run setup SQL unless the dashboard specifically reports that a required table or policy is missing. Never use a Supabase secret/service_role key in config.js.
+
+MANAGE YOUR WEBSITE PHOTOS
+In /admin.html, sign in and find “Website appearance”. Choose a new photo in the matching card and press its Save button. The hero, moodboard, story and logo images are separate from product photos. Product photos are managed in Product Studio.
+
+MANAGE CUSTOMER REVIEWS
+In /admin.html, scroll to “Customer love”. Upload a customer photo, enter the customer name, product name, rating and review text, then choose Published or Draft. Ask customers for permission before publishing their photos or private messages.
+
+SECURITY
+- Keep Supabase Row Level Security enabled.
+- Never share your owner password or service_role/secret key.
+- Public visitors can see published products and published reviews; draft items remain private.
